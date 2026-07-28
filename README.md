@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Guía rápida para activar Docker (Front v2 + Backend v2)
 
 Este repositorio está preparado para levantar ambos servicios con `docker compose`:
@@ -72,3 +73,6 @@ docker compose down -v
 
 - Guía funcional del frontend: [front v2/README.md](<./front v2/README.md>)
 - Guía funcional del backend: [backend v2/README.md](<./backend v2/README.md>)
+=======
+# pruebaPractica
+>>>>>>> 4190bbee2106776bc901f8edb7a6f05b0d166586
