@@ -1,0 +1,57 @@
+.screen-page {
+  color: #1f2937;
+}
+
+.screen-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  color: #111827;
+}
+
+.screen-title {
+  color: #111827;
+  margin-top: 0;
+}
+
+.screen-subtitle {
+  color: #374151;
+}
+
+.screen-section-title {
+  color: #1f2937;
+}
+
+.screen-page label {
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.screen-page input,
+.screen-page select {
+  color: #111827;
+  background: #fff;
+}
+
+.screen-page input::placeholder {
+  color: #6b7280;
+}
+
+.screen-page th {
+  color: #374151;
+  font-weight: 700;
+}
+
+.screen-page td {
+  color: #111827;
+}
+
+.screen-muted,
+.screen-empty {
+  color: #4b5563;
+}
+
+.screen-page button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
