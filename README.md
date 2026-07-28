@@ -72,3 +72,5 @@ docker compose down -v
 
 - Guía funcional del frontend: [front v2/README.md](<./front v2/README.md>)
 - Guía funcional del backend: [backend v2/README.md](<./backend v2/README.md>)
+=======
+# pruebaPractica
